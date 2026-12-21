@@ -1,0 +1,12 @@
+# Local inputs, generated outputs, and environments
+out-*/
+data/
+results/
+.experiment/
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
